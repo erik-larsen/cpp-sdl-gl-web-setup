@@ -1,5 +1,19 @@
 # cpp-sdl-gl-web-setup
-*Setup C/C++, SDL, and OpenGLES for building apps to run on the web and native Mac, Windows, and Linux too.*
+*Setup C/C++, SDL, and OpenGLES for building apps to run on the web and native Mac, Windows, and Linux.*
+
+## Web
+
+Install and activate [Emscripten](https://emscripten.org/docs/getting_started/downloads.html):
+
+```bash
+git clone https://github.com/emscripten-core/emsdk.git
+cd emsdk
+./emsdk install latest
+./emsdk activate latest
+
+: add this to your ~/.zshrc or ~/.bashrc
+source ./emsdk_env.sh
+```
 
 ## Mac
 
@@ -67,16 +81,4 @@ sudo apt install build-essential clang
 sudo apt install libsdl2-dev libsdl2-image-dev
 ```
 
-## Web
 
-Install and activate [Emscripten](https://emscripten.org/docs/getting_started/downloads.html):
-
-```bash
-git clone https://github.com/emscripten-core/emsdk.git
-cd emsdk
-./emsdk install latest
-./emsdk activate latest
-
-: add this to your ~/.zshrc or ~/.bashrc
-source ./emsdk_env.sh
-```
